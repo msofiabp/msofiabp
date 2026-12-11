@@ -15,7 +15,14 @@
 
 ---
 
-### ✦ About Me
+<h2 align="center">✦ About Me ✦</h2>
+
+Undergraduate student in **Computer Science at the Federal Rural University of Rio de Janeiro (UFRRJ)**, focused on **Software Engineering**, development best practices, systems modeling, and writing clean, scalable code.
+
+* 🎓 Pursuing a B.S. in Computer Science at the Federal Rural University of Rio de Janeiro (UFRRJ)
+* 🏗️ Focused on Software Engineering: software architecture, clean code, design patterns, and systems modeling
+* 🛠️ Practicing: Software engineering, computer architecture, computational logic, and C programming
+* 🌱 Applying agile principles, solid development practices, and code scalability[cite: 7]
 
 Undergraduate student in **Computer Science at the Federal Rural University of Rio de Janeiro (UFRRJ)**, focused on **Software Engineering**, development best practices, systems modeling, and writing clean, scalable code.
 
