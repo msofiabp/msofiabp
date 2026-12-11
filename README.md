@@ -67,9 +67,8 @@ Undergraduate student in **Computer Science at the Federal Rural University of R
 
 </div>
 
-</div>
 ---
-### 📊 Stats & Activity
+### 📊 GitHub Activity
 
 <div align="center">
   <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="82%" alt="Profile Details" />
