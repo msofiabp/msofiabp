@@ -19,13 +19,6 @@
 
 Undergraduate student in **Computer Science at the Federal Rural University of Rio de Janeiro (UFRRJ)**, focused on **Software Engineering**, development best practices, systems modeling, and writing clean, scalable code.
 
-* 🎓 Pursuing a B.S. in Computer Science at the Federal Rural University of Rio de Janeiro (UFRRJ)
-* 🏗️ Focused on Software Engineering: software architecture, clean code, design patterns, and systems modeling
-* 🛠️ Practicing: Software engineering, computer architecture, computational logic, and C programming
-* 🌱 Applying agile principles, solid development practices, and code scalability[cite: 7]
-
-Undergraduate student in **Computer Science at the Federal Rural University of Rio de Janeiro (UFRRJ)**, focused on **Software Engineering**, development best practices, systems modeling, and writing clean, scalable code.
-
 - 🎓 Pursuing a B.S. in Computer Science at the Federal Rural University of Rio de Janeiro (UFRRJ)
 - 🏗️ Focused on Software Engineering: software architecture, clean code, design patterns, and systems modeling
 - 🛠️ Practicing: Software engineering, computer architecture, computational logic, and C programming
@@ -33,7 +26,8 @@ Undergraduate student in **Computer Science at the Federal Rural University of R
 
 ---
 
-### 📂 My Projects (Click to explore)
+<h2 align="center">✦My Projects (Click to explore)✦</h2>
+
 
 <div align="center">
 
@@ -58,11 +52,10 @@ Undergraduate student in **Computer Science at the Federal Rural University of R
 </table>
 
 </div>
+
 ---
 
-### Tech Stack & Core Focus
-
-<div align="center">
+<h2 align="center">✦Tech Stack & Core Focus✦</h2>
 
 <div align="center">
 
@@ -75,8 +68,8 @@ Undergraduate student in **Computer Science at the Federal Rural University of R
 </div>
 
 ---
-### 📊 GitHub Activity
 
+<h2 align="center">✦GitHub Activity✦</h2>
 <div align="center">
   <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="82%" alt="Profile Details" />
   <br/>
