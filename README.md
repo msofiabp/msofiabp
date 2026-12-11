@@ -4,7 +4,7 @@
 
 <div align="center">
 
-[![Profile Views](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fkomarev.com%2Fghpvc%2F%3Fusername%3Dmsofiabp%26format%3Djson&query=%24.message&label=PROFILE%20VIEWS&color=9333ea&style=for-the-badge&labelColor=1a1b27)](https://github.com/msofiabp)
+[![Profile Views](https://visitor-badge.laobi.icu/badge?page_id=msofiabp.msofiabp&left_text=PROFILE%20VIEWS&left_color=%231a1b27&right_color=%239333ea&style=for-the-badge)](https://github.com/msofiabp)
 [![UFRRJ](https://img.shields.io/badge/UFRRJ-UNIVERSITY-9333ea?style=for-the-badge&labelColor=1a1b27)](https://portal.ufrrj.br/)
 [![Computer Science](https://img.shields.io/badge/FIELD-COMPUTER%20SCIENCE-9333ea?style=for-the-badge&labelColor=1a1b27)](https://www.britannica.com/science/computer-science)
 [![Language C](https://img.shields.io/badge/LANGUAGE-C-9333ea?style=for-the-badge&logo=c&logoColor=white&labelColor=1a1b27)](https://en.cppreference.com/w/c)
