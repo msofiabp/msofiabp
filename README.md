@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=1500&pause=350&color=A855F7&center=true&vCenter=true&multiline=true&width=700&height=130&lines=Hello+world!+%F0%9F%AA%90;I'm+Maria+Sofia!+%E2%9C%A8;printf(%22Welcome+to+my+GitHub!%22)%3B+%F0%9F%91%8B" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1500&pause=350&color=A855F7&center=true&vCenter=true&multiline=true&width=800&height=130&lines=Hello+world!+%F0%9F%AA%90;I'm+Maria+Sofia!+%E2%9C%A8;printf(%22Welcome+to+my+GitHub!%22)%3B+%F0%9F%91%8B" alt="Typing SVG" />
 </div>
 
 <div align="center">
