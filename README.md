@@ -27,17 +27,29 @@ Undergraduate student in **Computer Science at the Federal Rural University of R
 ### 📂 My Projects (Click to explore)
 
 <div align="center">
-  <a href="https://github.com/msofiabp/computer-architecture-labs">
-    <img src="./card-01.png.jpeg" width="235" alt="Computer Architecture Labs" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/msofiabp/lykeios">
-    <img src="./card-02.png.jpeg" width="235" alt="Lykeios" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/msofiabp/sistema-de-pedidos">
-    <img src="./card-03.png.jpeg" width="235" alt="Sistema de Pedidos" />
-  </a>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/msofiabp/computer-architecture-labs">
+        <img src="./assets/card-01.png.jpeg" width="100%" alt="Project 01 - Computer Architecture Labs" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/msofiabp">
+        <img src="./assets/card-02.png.jpeg" width="100%" alt="Project 02 - Lykeios" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/msofiabp">
+        <img src="./assets/card-03.png.jpeg" width="50%" alt="Project 03 - Sistema de Pedidos" />
+      </a>
+    </td>
+  </tr>
+</table>
+
 </div>
 ---
 
