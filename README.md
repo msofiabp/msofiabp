@@ -3,9 +3,12 @@
 </div>
 
 <div align="center">
-  <p><b>Computer Science Student | Systems Development</b></p>
-  <img src="https://img.shields.io/badge/UFRRJ-COMPUTER%20SCIENCE-7B2CBF?style=for-the-badge&labelColor=1A0D26" />
-  <img src="https://img.shields.io/badge/LANGUAGE-C-7B2CBF?style=for-the-badge&logo=c&logoColor=white&labelColor=1A0D26" />
+  <a href="https://www.britannica.com/science/computer-science" target="_blank">
+    <img src="https://img.shields.io/badge/UFRRJ-COMPUTER%20SCIENCE-9333ea?style=for-the-badge&labelColor=1a1b27" alt="UFRRJ - Computer Science" />
+  </a>
+  <a href="https://en.cppreference.com/w/c" target="_blank">
+    <img src="https://img.shields.io/badge/LANGUAGE-C-9333ea?style=for-the-badge&logo=c&logoColor=white&labelColor=1a1b27" alt="Language - C" />
+  </a>
 </div>
 
 ---
