@@ -25,11 +25,11 @@ Undergraduate student in **Computer Science at the Federal Rural University of R
 
 <div align="center">
   <a href="https://github.com/msofiabp/computer-architecture-labs">
-    <img src="./card-01.png.jpeg" width="280" alt="Computer Architecture Labs" style="margin: 8px;" />
+    <img src="./card-01.png.jpeg" width="280" alt="Computer Architecture Labs" />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://github.com/msofiabp/lykeios">
-    <img src="./card-02.png" width="280" alt="Lykeios" style="margin: 8px;" />
+    <img src="./card-02.png.jpeg" width="280" alt="Lykeios" />
   </a>
 </div>
 
