@@ -52,8 +52,10 @@ Undergraduate student in **Computer Science at the Federal Rural University of R
 ### 📊 Stats & Activity
 
 <div align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="49%" alt="Profile Details" />
-  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="Stats" />
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="82%" alt="Profile Details" />
+  <br/>
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="40%" alt="Stats" />
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="40%" alt="Top Languages" />
 </div>
 
 <div align
