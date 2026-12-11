@@ -3,12 +3,11 @@
 </div>
 
 <div align="center">
-  <a href="https://www.britannica.com/science/computer-science" target="_blank">
-    <img src="https://img.shields.io/badge/UFRRJ-COMPUTER%20SCIENCE-9333ea?style=for-the-badge&labelColor=1a1b27" alt="UFRRJ - Computer Science" />
-  </a>
-  <a href="https://en.cppreference.com/w/c" target="_blank">
-    <img src="https://img.shields.io/badge/LANGUAGE-C-9333ea?style=for-the-badge&logo=c&logoColor=white&labelColor=1a1b27" alt="Language - C" />
-  </a>
+
+[![UFRRJ](https://img.shields.io/badge/UFRRJ-UNIVERSITY-9333ea?style=for-the-badge&labelColor=1a1b27)](https://portal.ufrrj.br/)
+[![Computer Science](https://img.shields.io/badge/FIELD-COMPUTER%20SCIENCE-9333ea?style=for-the-badge&labelColor=1a1b27)](https://www.britannica.com/science/computer-science)
+[![Language C](https://img.shields.io/badge/LANGUAGE-C-9333ea?style=for-the-badge&logo=c&logoColor=white&labelColor=1a1b27)](https://en.cppreference.com/w/c)
+
 </div>
 
 ---
