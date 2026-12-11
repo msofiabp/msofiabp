@@ -55,7 +55,9 @@ Undergraduate student in **Computer Science at the Federal Rural University of R
   <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="82%" alt="Profile Details" />
   <br/>
   <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="40%" alt="Stats" />
-  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="40%" alt="Top Languages" />
+  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="40%" alt="Productive Time" />
+  <br/><br/>
+  <img src="https://raw.githubusercontent.com/msofiabp/msofiabp/output/github-contribution-grid-snake-dark.svg" width="85%" alt="Contribution Snake" />
 </div>
 
 <div align
