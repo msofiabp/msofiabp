@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=500&pause=2500&color=A855F7&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=130&lines=Hello+world!+%F0%9F%AA%90;I'm+Maria+Sofia!+%E2%9C%A8;printf(%22Welcome+to+my+GitHub!%22))](https://github.com/msofiabp)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=300&pause=3000&color=A855F7&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=130&lines=Hello+world!+%F0%9F%AA%90;I'm+Maria+Sofia!+%E2%9C%A8;printf(%22Welcome+to+my+GitHub!%22))](https://github.com/msofiabp)
 
 </div>
 
