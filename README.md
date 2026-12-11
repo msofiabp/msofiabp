@@ -24,12 +24,9 @@ Undergraduate student in **Computer Science at the Federal Rural University of R
 ### 📂 My Projects (Click to explore)
 
 <div align="center">
-
-  <!-- CARD 1: ROOM-263 -->
-  <a href="https://github.com/msofiabp/ROOM-263">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=msofiabp&repo=ROOM-263&theme=dark&bg_color=1A0D26&title_color=C77DFF&icon_color=C77DFF&text_color=E0AAFF&border_color=4A2868" width="380" />
+  <a href="https://github.com/msofiabp/computer-architecture-labs">
+    <img src="./card-01.png.jpeg" width="290" alt="Computer Architecture Labs" />
   </a>
-
 </div>
 
 ---
