@@ -49,12 +49,11 @@ Undergraduate student in **Computer Science at the Federal Rural University of R
 </div>
 
 ---
-
-### Stats & Activity
+### 📊 Stats & Activity
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=msofiabp&show_icons=true&theme=dark&bg_color=1A0D26&title_color=C77DFF&icon_color=C77DFF&text_color=E0AAFF&border_color=4A2868&include_all_commits=true&count_private=true"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=msofiabp&layout=compact&theme=dark&bg_color=1A0D26&title_color=C77DFF&text_color=E0AAFF&border_color=4A2868"/>
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="49%" alt="Profile Details" />
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="Stats" />
 </div>
 
 <div align
