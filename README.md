@@ -55,11 +55,15 @@ Undergraduate student in **Computer Science at the Federal Rural University of R
 
 <div align="center">
 
-[![C](https://img.shields.io/badge/C-1a1b27?style=flat&logo=c&logoColor=a855f7)](https://en.cppreference.com/w/c)
-[![VS Code](https://img.shields.io/badge/VS%20Code-1a1b27?style=flat&logo=visualstudiocode&logoColor=a855f7)](https://code.visualstudio.com/docs)
-[![Programming Logic](https://img.shields.io/badge/Programming%20Logic-9333ea?style=flat)](https://plato.stanford.edu/entries/logic-classical/)
-[![Software Engineering](https://img.shields.io/badge/Software%20Engineering-9333ea?style=flat)](https://www.computer.org/education/bodies-of-knowledge/software-engineering)
-[![Computer Architecture](https://img.shields.io/badge/Computer%20Architecture-9333ea?style=flat)](https://www.britannica.com/technology/computer-architecture)
+<div align="center">
+
+[![C](https://img.shields.io/badge/C-1a1b27?style=for-the-badge&logo=c&logoColor=a855f7)](https://en.cppreference.com/w/c)
+[![VS Code](https://img.shields.io/badge/VS%20CODE-1a1b27?style=for-the-badge&logo=visualstudiocode&logoColor=a855f7)](https://code.visualstudio.com/docs)
+[![Programming Logic](https://img.shields.io/badge/PROGRAMMING%20LOGIC-9333ea?style=for-the-badge)](https://plato.stanford.edu/entries/logic-classical/)
+[![Software Engineering](https://img.shields.io/badge/SOFTWARE%20ENGINEERING-9333ea?style=for-the-badge)](https://www.computer.org/education/bodies-of-knowledge/software-engineering)
+[![Computer Architecture](https://img.shields.io/badge/COMPUTER%20ARCHITECTURE-9333ea?style=for-the-badge)](https://www.britannica.com/technology/computer-architecture)
+
+</div>
 
 </div>
 ---
