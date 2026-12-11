@@ -4,6 +4,7 @@
 
 <div align="center">
 
+[![Profile Views](https://komarev.com/ghpvc/?username=msofiabp&label=PROFILE%20VIEWS&color=9333ea&style=for-the-badge&labelColor=1a1b27)](https://github.com/msofiabp)
 [![UFRRJ](https://img.shields.io/badge/UFRRJ-UNIVERSITY-9333ea?style=for-the-badge&labelColor=1a1b27)](https://portal.ufrrj.br/)
 [![Computer Science](https://img.shields.io/badge/FIELD-COMPUTER%20SCIENCE-9333ea?style=for-the-badge&labelColor=1a1b27)](https://www.britannica.com/science/computer-science)
 [![Language C](https://img.shields.io/badge/LANGUAGE-C-9333ea?style=for-the-badge&logo=c&logoColor=white&labelColor=1a1b27)](https://en.cppreference.com/w/c)
