@@ -15,7 +15,7 @@
 
 ---
 
-### About Me
+### ✦ About Me
 
 Undergraduate student in **Computer Science at the Federal Rural University of Rio de Janeiro (UFRRJ)**, focused on **Software Engineering**, development best practices, systems modeling, and writing clean, scalable code.
 
